@@ -19,6 +19,16 @@ Reverse engineering, website cloning, software analysis and clean-room rebuilds 
 
 > **Keywords:** MCP server, Model Context Protocol, Claude connector, ChatGPT connector, Grok connector, Cursor plugin, Codex, Gemini CLI, reverse engineering, website analyzer, website cloner, app teardown, API discovery, game file inspection, software analysis, clean-room rebuild, AI agent tools, evidence-based analysis, Rust, open source.
 
+<p align="center"><img alt="Pickaxe demo: an AI studies a website and returns evidence" src="docs/launch/pickaxe-demo.gif" width="720"></p>
+
+## Try it in 30 seconds
+
+1. Add `https://pickaxe.run/mcp` as a custom connector in Claude, ChatGPT or Grok (steps below).
+2. Ask: *"Use Pickaxe to study https://example.com and tell me how it's built."*
+3. Or paste any public URL into the [live report page](https://pickaxe.run/report) and read the evidence in your browser.
+
+If it helps, a star on GitHub helps other builders find it.
+
 ## See it work
 
 You say: *"Use Pickaxe to study this booking site and build me my own version."*
