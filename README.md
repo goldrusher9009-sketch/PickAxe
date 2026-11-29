@@ -79,6 +79,8 @@ The installer sets up Pickaxe, adds its reverse-engineering toolkit beside it, a
 Codex, Gemini CLI, Copilot and more). Restart your agent and say *"Use Pickaxe to study this app."*
 Use `--no-rea` to skip REA and `--dry-run` to preview.
 
+Prefer Rust tooling? `cargo install --git https://github.com/goldrusher9009-sketch/PickAxe pickaxe-cli` installs the CLI and MCP server in one line.
+
 ## What it does
 
 1. **Study:** inspect a website, desktop app, phone app, game or file with real tools, with the
