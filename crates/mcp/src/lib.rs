@@ -937,7 +937,7 @@ pub fn serve_http(engine: Arc<Engine>, mut opts: ServerOptions, addr: &str, toke
     let server = Arc::new(Server::new(engine, opts, Box::new(buf.clone())));
     for conn in listener.incoming() {
         let Ok(mut stream) = conn else { continue };
-        let _ = stream.set_read_timeout(Some(std::time::Duration::from_secs(30)));
+        let _ = stream.set_read_timeout(Some(std::time::Duration::from_secs(8)));
         let mut data = Vec::new();
         let mut chunk = [0u8; 8192];
         let header_end = loop {
